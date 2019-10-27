@@ -13,8 +13,14 @@ Chinese:
 用记事本打开config 设置配置文件
 deploy:
   type: git
-  repo: https://（博客名）:（邮箱）@github.com/（博客名）/（你的）.github.io
+  repo: https://（github名）:（邮箱）@github.com/（GitHub名）/（你的博客名）.github.io
   branch: master 
+
+然后在cmd用 hexo clean  再用  hexo g  再用   hexo  d
+
+
+
+
 
 
 
